@@ -1,0 +1,33 @@
+{
+  "episode": "{{DATE}}-{{SLUG}}",
+  "title": "{{TITLE}}",
+  "pillar": "{{PILLAR}}",
+  "engine": "TBD",
+  "helpers": [],
+  "resolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "fps": 30,
+  "audio": {
+    "master": "aroll.wav",
+    "words": "words.json",
+    "targetLufs": -16.0,
+    "truePeakMaxDbfs": -1.5
+  },
+  "assets": [],
+  "shots": [
+    {
+      "id": "shot-01-hook",
+      "startSec": 0.0,
+      "endSec": 2.5,
+      "layout": "stacked-split",
+      "cameraMove": "zoom-in-ease",
+      "broll": null,
+      "superText": "HOOK HEADLINE",
+      "highlightWord": "HEADLINE",
+      "sfx": "impact-subtle",
+      "notes": "Isi timestamp presisi berdasarkan words.json setelah autocut apply."
+    }
+  ]
+}
